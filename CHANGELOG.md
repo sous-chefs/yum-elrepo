@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the yum-elrepo cookbook.
 
+## [3.0.1](https://github.com/sous-chefs/yum-elrepo/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([96f4448](https://github.com/sous-chefs/yum-elrepo/commit/96f4448cf558b513cb717e3cf2c9f87d5ba1f005))
+
 ## [3.0.0](https://github.com/sous-chefs/yum-elrepo/compare/v2.4.0...v3.0.0) (2026-05-05)
 
 
